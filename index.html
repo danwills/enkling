@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dan Wills · Enkling</title>
+  <meta name="description" content="Dan Wills helps artists, studios and curious people with Houdini setups and tools, shaders and generative art, interactive web pieces, Android apps and teaching.">
+  <meta property="og:title" content="Dan Wills · Enkling">
+  <meta property="og:description" content="Houdini setups and tools, shaders and generative art, interactive web pieces, apps and teaching, from twenty years in film visual effects.">
+  <meta name="theme-color" content="#07080c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='none' stroke='%238fd6c8' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <main>
+    <header class="hero">
+      <p class="kicker">Enkling</p>
+      <h1>Dan Wills</h1>
+      <p class="lede">I help artists, studios and curious people turn ideas into living systems: Houdini setups and tools, shaders and generative art, interactive web pieces and apps, and the teaching to go with them.</p>
+      <p class="role">Twenty years in film visual effects, and deep, well-seasoned, uniquely human intuition about systems and synthesis, now amplified with help from machines.</p>
+      <p class="cta"><a class="button" data-mail href="#contact">Get in touch</a></p>
+    </header>
+
+    <section id="services">
+      <h2>What I can help with</h2>
+      <ul class="cards">
+        <li>
+          <h3>Houdini &amp; FX</h3>
+          <p>Procedural setups, simulation, HDAs and tools: consulting on a tricky shot, or building something your team can reuse.</p>
+        </li>
+        <li>
+          <h3>Pipeline &amp; tooling</h3>
+          <p>Python tools, automation and glue between applications, so that artists spend their time on the work and not the plumbing.</p>
+        </li>
+        <li>
+          <h3>Shaders &amp; generative art</h3>
+          <p>GLSL and WGSL shaders, reaction-diffusion, fractals and feedback systems. Commissioned stills, loops and live pieces.</p>
+        </li>
+        <li>
+          <h3>Interactive web</h3>
+          <p>WebGPU and WebGL experiences that run in the browser, from a single striking piece to a small interactive toolkit.</p>
+        </li>
+        <li>
+          <h3>Android apps</h3>
+          <p>Small, focused apps, especially visual ones: wallpapers, slideshows and anything that has a shader at its heart.</p>
+        </li>
+        <li>
+          <h3>Tutoring &amp; mentoring</h3>
+          <p>One-on-one or small-group teaching in Houdini, VEX, Python and shaders, at your pace and aimed at what you want to make.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="job-head">
+          <h3>Rising Sun Pictures</h3>
+          <span class="dates">2002 – present</span>
+        </div>
+        <p class="job-role">Pipeline TD · Houdini Educator</p>
+        <p>More than twenty years at one of Australia's leading visual effects studios, through three generations of tools: Maya, then XSI, then Houdini, which is where the fun really started. I now build pipeline tools and teach Houdini to artists across the studio.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Personal projects</h2>
+      <ul class="projects">
+        <li>
+          <a href="https://danwills.github.io/ultraiterator/">UltraIterator</a>
+          <p>An Android app, in testing, that takes you on an audio-responsive journey through about two thousand of my fractals, discovered over many years. They drift and dive into their own zooms, moving with whatever music is playing. More than 2,500 fractals have been ported from Ultra Fractal to GPU shaders, so the phone can keep drawing past the edge of a render, as deep as the hardware allows.</p>
+        </li>
+        <li>
+          <a href="https://danwills.github.io/rdui/">rdui</a>
+          <p>A WebGPU toolkit for building contraptions and user interfaces out of live reaction-diffusion simulations.</p>
+        </li>
+        <li>
+          <a href="https://github.com/danwills/EnkiShaderEditor">EnkiShaderEditor</a>
+          <p>My fork of Shader Editor, an Android app for writing GLSL shaders and running them as live wallpaper.</p>
+        </li>
+        <li>
+          <a href="https://github.com/danwills/openmpt-houdini-importer">OpenMPT Houdini importer</a>
+          <p>Imports tracker-module music into Houdini for tightly synchronised, demoscene-flavoured visualisations.</p>
+        </li>
+        <li>
+          <a href="https://github.com/danwills/tyler">tyler</a>
+          <p>A pixel and particle feedback experiment.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Tell me a little about what you have in mind. I'm happy to have a free, no-obligation chat to see whether I'm the right fit.</p>
+      <p class="email"><a data-mail href="#contact">gdanzo [at] gmail.com</a></p>
+      <p class="links"><a href="https://github.com/danwills">GitHub</a> · <a href="http://www.ultraiterator.blogspot.com/">Blog</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>The background is a live shader. It pauses when this tab is hidden and stays still if you prefer reduced motion.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
