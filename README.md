@@ -8,7 +8,7 @@ The source for Enkling, Dan Wills's freelance services site. It covers:
   generative art, interactive web pieces, Android apps, and tutoring.
 - **Experience:** more than twenty years at Rising Sun Pictures, now as
   Pipeline TD and Houdini Educator.
-- **Personal projects:** UltraIterator, rdui, EnkiShaderEditor, the OpenMPT
+- **Personal projects:** UltraIterator, RDUI, Enki Shader Editor, the OpenMPT
   Houdini importer and more.
 - **Contact:** how to get in touch.
 
